@@ -1,9 +1,9 @@
 {
   "personal": {
     "name": "Rajat Ravindra Koorse",
-    "title": "AI-ML Engineer",
+    "title": "AI-ML Senior Engineer",
     "subtitle": "GenAI • Multimodal Perception • Agentic Workflows",
-    "bio": "Over 3+ years of professional experience in developing scalable, high-performance AI-ML applications with a focus on GenAI and multimodal perception. Expertise in architecting LLM-driven pipelines, RAG-based architectures, and Agentic workflows. Skilled in deep learning-based perception modules for multi-modal sensor fusion (Camera, LiDAR, Radar).",
+    "bio": "Over 3+ years of professional experience developing scalable, high-performance AI-ML applications focused on GenAI and multimodal perception. Expertise in architecting LLM-driven pipelines, RAG architectures, Agentic workflows, synthetic data generation, and deep learning sensor fusion (Camera, LiDAR, Radar). Proven ability to deliver production-grade AI solutions using Python, Flask, and AWS with optimized latency and full-stack REST API integration.",
     "location": "Bangalore, India",
     "email": "rajatkoorse.rk@gmail.com",
     "phone": "+91 8618908564",
@@ -19,7 +19,7 @@
     {
       "id": "exp-001",
       "company": "Tata Elxsi Ltd",
-      "role": "AI-ML Engineer",
+      "role": "AI-ML Senior Engineer",
       "duration": "Mar 2024 – Present",
       "location": "Bangalore, India",
       "type": "Full-time",
@@ -29,12 +29,13 @@
         {
           "name": "GenAI-Powered ADAS Scenario Intelligence Platform",
           "bullets": [
-            "Led end-to-end development of a GenAI platform to automate critical ADAS scenario retrieval and scene understanding pipelines for autonomous validation.",
+            "Led the end-to-end development of a GenAI platform to automate critical ADAS scenario retrieval and scene understanding pipelines for autonomous validation.",
             "Architected LLM-driven multimodal processing engines capable of digesting visual, textual, and tabular sensor data to extract behavioral patterns and edge cases.",
             "Designed and deployed 20+ automated testing workflows using Agentic AI, accelerating validation timelines for Software-Defined Vehicle (SDV) modules by 40%.",
             "Engineered production-ready microservices using Python and Flask to interface seamlessly with commercial LLM and vision APIs under high-concurrency constraints.",
             "Conducted extensive model performance tuning and quantization techniques, driving down inference latency by 30% while retaining model evaluation accuracy.",
-            "Containerized application workflows using Docker and established scalable deployment patterns on AWS ECS, ensuring 99.9% pipeline availability."
+            "Containerized application workflows using Docker and established scalable deployment patterns on AWS ECS, ensuring 99.9% pipeline availability.",
+            "Prepared detailed technical design documentation and established system performance baselines to ensure alignment with enterprise-grade deployment standards."
           ]
         },
         {
@@ -44,7 +45,8 @@
             "Constructed specialized synthetic data generation pipelines to dynamically generate rare target profiles and edge-case hazards, boosting model accuracy on unseen data by 25%.",
             "Integrated a highly responsive RAG (Retrieval-Augmented Generation) infrastructure over enterprise vector databases, allowing internal teams to query dense sensor logs using natural language.",
             "Developed and exposed customized REST APIs to handle high-throughput telemetry streams, enabling smooth integration with backend validation systems.",
-            "Implemented robust continuous validation logic to track model performance drift across recurring regression cycles, achieving an aggregate 95% bug-resolution rate prior to staging."
+            "Implemented robust continuous validation logic to track model performance drift across recurring regression cycles, achieving an aggregate 95% bug-resolution rate prior to staging.",
+            "Designed real-time metrics dashboards within internal full-stack platforms to surface active model evaluation stats, inference timings, and edge-case highlights."
           ]
         }
       ]
@@ -62,11 +64,12 @@
         {
           "name": "Technical Training & Mentorship",
           "bullets": [
-            "Designed and delivered comprehensive, hands-on technical training curriculum covering core AI and Machine Learning paradigms utilizing Python, TensorFlow, and Keras.",
-            "Led deep-dive instructional sessions on classical ML algorithms, deep neural network architectures, computer vision basics, and NLP techniques.",
-            "Guided over 10+ end-to-end, real-world development projects, navigating teams through the entire engineering pipeline from EDA to production-grade model deployment.",
+            "Designed and delivered comprehensive, hands-on technical training curriculum covering core Artificial Intelligence and Machine Learning paradigms utilizing Python, TensorFlow, and Keras.",
+            "Led deep-dive instructional sessions on classical machine learning algorithms, deep neural network architectures, computer vision basics, and natural language processing techniques.",
+            "Guided over 10+ end-to-end, real-world development projects, navigating teams through the entire engineering pipeline from exploratory data analysis and algorithm selection to production-grade model deployment.",
             "Mentored software developers and engineering students on scalable AI architecture choices, data preprocessing strategies, hyperparameter tuning, and model evaluation metrics.",
-            "Evaluated student code and architectural designs, delivering constructive technical feedback to align academic projects with enterprise-level code quality standards."
+            "Established industry best practices for writing clean, modular ML code, ensuring proper model versioning, reproducibility, and optimal resource utilization during training phases.",
+            "Evaluated student code and architectural designs, delivering constructive technical feedback to align academic projects with enterprise-level code quality and engineering standards."
           ]
         }
       ]
@@ -84,9 +87,8 @@
         {
           "name": "Client Projects",
           "bullets": [
-            "Delivered 15+ full stack and backend-driven projects for clients across various industries.",
-            "Built scalable backend services, data pipelines, and API integrations.",
-            "Worked with technologies including Python, Java, PHP, MySQL, and various frontend frameworks."
+            "Delivered 15+ full stack and backend-driven projects for clients.",
+            "Built scalable backend services, data pipelines, and API integrations."
           ]
         }
       ]
@@ -98,28 +100,26 @@
       "icon": "code",
       "items": [
         "Python",
-        "Java",
-        "SQL",
-        "PHP",
-        "JavaScript",
-        "HTML/CSS"
+        "Java"
       ]
     },
     "ml": {
       "label": "AI / Machine Learning",
       "icon": "brain",
       "items": [
+        "Algorithms",
         "Deep Learning",
         "Neural Networks",
+        "Data Analysis",
         "Computer Vision",
         "NLP",
-        "RAG Architecture",
-        "LLM APIs",
-        "Multimodal AI",
-        "Agentic Workflows",
         "Semantic Search",
         "Synthetic Data Generation",
         "Prompt Engineering",
+        "RAG",
+        "LLM APIs",
+        "Multimodal AI",
+        "Agent-style Workflows",
         "PyTorch",
         "TensorFlow",
         "LangChain",
@@ -130,15 +130,15 @@
       "label": "Tools & Platforms",
       "icon": "tools",
       "items": [
+        "VS Code",
+        "GitHub",
+        "RStudio",
+        "Tableau",
         "AWS (ECS)",
         "GCP",
         "Docker",
         "Flask",
-        "FastAPI",
-        "GitHub",
-        "VS Code",
-        "Tableau",
-        "RStudio"
+        "FastAPI (basic)"
       ]
     },
     "databases": {
@@ -146,8 +146,7 @@
       "icon": "database",
       "items": [
         "MySQL",
-        "MongoDB",
-        "Vector Databases"
+        "MongoDB"
       ]
     }
   },
@@ -275,7 +274,7 @@
   ],
   "hero": {
     "typedStrings": [
-      "AI-ML Engineer",
+      "AI-ML Senior Engineer",
       "GenAI Architect",
       "LLM Pipeline Builder",
       "Multimodal AI Specialist",
@@ -288,11 +287,11 @@
       },
       {
         "number": "20+",
-        "label": "Workflows Built"
+        "label": "Agentic Workflows"
       },
       {
         "number": "40%",
-        "label": "Latency Reduced"
+        "label": "Faster Validation"
       },
       {
         "number": "15+",
@@ -301,7 +300,7 @@
     ]
   },
   "meta": {
-    "lastUpdated": "2025-07-12",
+    "lastUpdated": "2026-12-02",
     "version": "1.0.0"
   }
 }
