@@ -260,18 +260,57 @@ function renderEducation(education) {
 
 // ── Certifications ──────────────────────────────────────────
 function renderCertifications(certs) {
+  const badgesContainer = document.getElementById('certs-badges-grid');
   const container = document.getElementById('certs-grid');
   if (!container || !certs) return;
 
-  container.innerHTML = certs.map(cert => `
+  const credlyCerts = certs.filter(c => c.credlyBadgeId);
+  const standardCerts = certs.filter(c => !c.credlyBadgeId);
+
+  if (badgesContainer) {
+    badgesContainer.innerHTML = credlyCerts.map(cert => `
+      <div class="cert-credly-card reveal">
+        <div class="cert-credly-embed">
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="${cert.credlyBadgeId}" data-share-badge-host="https://www.credly.com"></div>
+        </div>
+        <div class="cert-credly-info">
+          <span class="cert-verified-pill"><i class="fas fa-shield-alt"></i> Verified Digital Credential</span>
+          <div class="cert-credly-title">${cert.title}</div>
+          <div class="cert-credly-meta">${cert.issuer} · ${cert.year}</div>
+          ${cert.url ? `<a href="${cert.url}" target="_blank" rel="noopener" class="cert-verify-link"><i class="fas fa-external-link-alt"></i> Verify on Credly</a>` : ''}
+        </div>
+      </div>
+    `).join('');
+
+    if (credlyCerts.length) {
+      loadCredlyEmbedScript();
+    }
+  }
+
+  container.innerHTML = standardCerts.map(cert => `
     <div class="cert-card reveal">
       <div class="cert-icon"><i class="fas fa-certificate"></i></div>
       <div>
-        <div class="cert-title">${cert.title}</div>
+        <div class="cert-title">
+          ${cert.url
+            ? `<a href="${cert.url}" target="_blank" rel="noopener" style="color:inherit;">${cert.title} <i class="fas fa-external-link-alt" style="font-size:0.7rem; opacity:0.6; margin-left:4px;"></i></a>`
+            : cert.title}
+        </div>
         <div class="cert-meta">${cert.issuer} · ${cert.year}</div>
       </div>
     </div>
   `).join('');
+}
+
+function loadCredlyEmbedScript() {
+  const existing = document.getElementById('credly-embed-script');
+  if (existing) existing.remove();
+  const script = document.createElement('script');
+  script.id = 'credly-embed-script';
+  script.type = 'text/javascript';
+  script.async = true;
+  script.src = 'https://cdn.credly.com/assets/utilities/embed.js';
+  document.body.appendChild(script);
 }
 
 // ── Achievements ─────────────────────────────────────────────

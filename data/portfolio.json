@@ -218,6 +218,14 @@
   ],
   "certifications": [
     {
+      "id": "cert-005",
+      "title": "SAP Certified - SAP Generative AI Developer",
+      "issuer": "SAP",
+      "year": "2026",
+      "url": "https://www.credly.com/badges/a23a7382-1860-4654-ab00-15e73dd50a91",
+      "credlyBadgeId": "a23a7382-1860-4654-ab00-15e73dd50a91"
+    },
+    {
       "id": "cert-001",
       "title": "Python for Data Science",
       "issuer": "NPTEL",

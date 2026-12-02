@@ -909,6 +909,95 @@ img { max-width: 100%; }
 }
 
 /* ── Certifications ─────────────────────────────────────── */
+.certs-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+.certs-badges-grid:empty {
+  display: none;
+}
+.cert-credly-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-card);
+  transition: all var(--duration-base) var(--ease);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.cert-credly-card:hover {
+  border-color: var(--border-glow);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-glow);
+}
+.cert-credly-embed {
+  flex-shrink: 0;
+  width: 162px;
+  min-height: 282px;
+  padding: 6px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.cert-credly-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.cert-verified-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: var(--green-accent);
+}
+.cert-credly-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+.cert-credly-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+.cert-verify-link {
+  margin-top: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--cyan);
+  background: var(--cyan-dim);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--duration-base) var(--ease);
+}
+.cert-verify-link:hover {
+  background: var(--cyan);
+  color: var(--bg-primary);
+  border-color: var(--cyan);
+}
 .certs-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -1089,6 +1178,9 @@ footer a { color: var(--cyan); }
 @media (max-width: 600px) {
   .section { padding: 64px 0; }
   .container { padding: 0 16px; }
+  .certs-badges-grid { grid-template-columns: 1fr; }
+  .cert-credly-card { flex-direction: column; text-align: center; }
+  .cert-credly-info { align-items: center; }
 }
 
 /* ── Mobile Nav Open ────────────────────────────────────── */

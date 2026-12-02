@@ -765,6 +765,9 @@ function renderCertsList() {
           <div class="field"><label>Year</label><input type="text" id="cert-${i}-year" value="${c.year || ''}" placeholder="2024" /></div>
           <div class="field"><label>Certificate URL (optional)</label><input type="url" id="cert-${i}-url" value="${c.url || ''}" placeholder="https://..." /></div>
         </div>
+        <div class="form-row full">
+          <div class="field"><label>Credly Badge ID (optional)</label><input type="text" id="cert-${i}-credly" value="${c.credlyBadgeId || ''}" placeholder="e.g. a23a7382-1860-4654-ab00-15e73dd50a91" /></div>
+        </div>
         <button class="btn btn-primary btn-sm" onclick="saveCert(${i})"><i class="fas fa-save"></i> Save</button>
       </div>
     </div>
@@ -789,6 +792,7 @@ function saveCert(i) {
   c.issuer = getVal(`cert-${i}-issuer`);
   c.year = getVal(`cert-${i}-year`);
   c.url = getVal(`cert-${i}-url`);
+  c.credlyBadgeId = getVal(`cert-${i}-credly`);
   renderCertsList();
   toast('Certification saved locally.', 'success');
 }
