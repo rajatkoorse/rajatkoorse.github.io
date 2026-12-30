@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI/UX Portfolio — Rajat Koorse</title>
+  <meta name="description" content="UI/UX and Product Design portfolio of Rajat Koorse — cross-platform mobile/web systems, Figma design systems, and AI-ML product interfaces." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="../assets/css/main.css?v=3" />
+  <link rel="stylesheet" href="uiux.css?v=1" />
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+
+<!-- Navigation -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container nav-inner">
+    <a href="../" class="nav-logo" aria-label="Back to main portfolio">
+      <img src="../assets/img/logo.png" alt="Rajat Koorse Logo" class="nav-logo-img" />
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#projects">Engineering</a></li>
+      <li><a href="#featured">Featured Case Study</a></li>
+      <li><a href="#work">Case Studies</a></li>
+      <li><a href="#system">Design System</a></li>
+      <li><a href="../notes/" class="nav-cta"><i class="fas fa-book-open"></i> Notes</a></li>
+    </ul>
+    <div class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation" onclick="document.getElementById('nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="ux-hero">
+  <div class="container">
+    <div class="ux-hero-badge">
+      <span class="hero-badge-dot"></span>
+      <span>Product Design • Figma Systems • Full-Stack Execution</span>
+    </div>
+    <h1 class="ux-hero-title">
+      UI/UX Portfolio by <span class="gradient-text">Rajat Koorse</span>
+    </h1>
+    <p class="ux-hero-sub">
+      Designing calm, high-contrast, cross-platform interfaces where complex engineering—encrypted health timelines, crowdsourced operational benchmarks, and GenAI pipelines—feels effortless for everyone.
+    </p>
+    <div class="ux-hero-actions">
+      <a href="https://www.figma.com/design/znrMTdxx1dprXy9bKwnedv" target="_blank" rel="noopener" class="btn btn-primary">
+        <i class="fa-brands fa-figma"></i> Open VisitBrief Figma
+      </a>
+      <a href="#featured" class="btn btn-outline">
+        <i class="fas fa-layer-group"></i> Explore Case Studies
+      </a>
+      <a href="../" class="btn btn-outline">
+        <i class="fas fa-arrow-left"></i> Back to Engineering Site
+      </a>
+    </div>
+
+    <div class="ux-process-grid">
+      <div class="ux-process-card">
+        <span class="ux-step">01</span>
+        <h3>Problem &amp; Gap Research</h3>
+        <p>Map real everyday friction points across socioeconomic tiers before opening Figma.</p>
+      </div>
+      <div class="ux-process-card">
+        <span class="ux-step">02</span>
+        <h3>Tokens &amp; Systems First</h3>
+        <p>Scoped Figma variables for color, spacing, and radius synced 1:1 with TypeScript theme files.</p>
+      </div>
+      <div class="ux-process-card">
+        <span class="ux-step">03</span>
+        <h3>Privacy-Aware UX</h3>
+        <p>Explicit DPDP consent states, zero-knowledge QR flows, and unambiguous status hierarchy.</p>
+      </div>
+      <div class="ux-process-card">
+        <span class="ux-step">04</span>
+        <h3>Ship Cross-Platform</h3>
+        <p>Single Expo codebase targeting iOS, Android, and Web backed by a central Cloudflare D1 API.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Featured Case Study: VisitBrief -->
+<section class="section section-alt" id="featured">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Featured Case Study • 2026</span>
+      <h2 class="section-title gradient-text">VisitBrief</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="ux-featured">
+      <div class="ux-featured-info">
+        <div class="ux-tag-row">
+          <span class="ux-pill ux-pill-cyan">Mobile + Web</span>
+          <span class="ux-pill ux-pill-green">Health-Tech</span>
+          <span class="ux-pill ux-pill-purple">Figma System</span>
+          <span class="ux-pill">Expo + Cloudflare D1</span>
+        </div>
+
+        <h3 class="ux-case-heading">1-Page Doctor Brief meets Anonymous Clinic Wait &amp; Fee Truth</h3>
+        <p class="ux-case-copy">
+          Families walk into 5-minute doctor consultations scrolling through dozens of scattered WhatsApp photos and lab PDFs—while having no reliable way to know real walk-in wait times or actual fees before visiting a clinic or diagnostic lab.
+        </p>
+
+        <div class="ux-metrics-row">
+          <div class="ux-metric">
+            <span class="ux-metric-val">27</span>
+            <span class="ux-metric-lbl">Figma Variables</span>
+          </div>
+          <div class="ux-metric">
+            <span class="ux-metric-val">4</span>
+            <span class="ux-metric-lbl">Core Mobile Flows</span>
+          </div>
+          <div class="ux-metric">
+            <span class="ux-metric-val">1</span>
+            <span class="ux-metric-lbl">Central Sync DB</span>
+          </div>
+          <div class="ux-metric">
+            <span class="ux-metric-val">$0</span>
+            <span class="ux-metric-lbl">24/7 Host Target</span>
+          </div>
+        </div>
+
+        <ul class="ux-highlights">
+          <li><strong>Logical Two-Vault UX:</strong> Private encrypted family records and public anonymous wait/fee logs stay visibly separated in both UI copy and database schema.</li>
+          <li><strong>Common → Affluent Scale:</strong> Free single-profile brief &amp; public lookups for everyone; multi-member sync &amp; caregiver packets for higher-complexity households.</li>
+          <li><strong>Senior-Friendly Contrast:</strong> Clinical Teal (<code>#0D9488</code>) on crisp slate canvas (<code>#F8FAFC</code>) with Inter typography and scannable status chips.</li>
+          <li><strong>Outlier-Resistant Data UI:</strong> Shows medians (never skewed averages) with clear sample-size badges and separate DPDP consent.</li>
+        </ul>
+
+        <div class="ux-featured-actions">
+          <a href="https://www.figma.com/design/znrMTdxx1dprXy9bKwnedv" target="_blank" rel="noopener" class="btn btn-primary">
+            <i class="fa-brands fa-figma"></i> Inspect Live Figma File
+          </a>
+          <button type="button" class="btn btn-outline" data-open-case="visitbrief">
+            <i class="fas fa-expand"></i> Read Full UX Breakdown
+          </button>
+        </div>
+      </div>
+
+      <div class="ux-featured-visuals">
+        <figure class="ux-phone-frame">
+          <img src="../assets/img/uiux/visitbrief-doctor-brief.png" alt="VisitBrief 1-Page Doctor Brief screen exported from Figma" loading="lazy" />
+          <figcaption>01 • Doctor Brief (QR Ready)</figcaption>
+        </figure>
+        <figure class="ux-phone-frame ux-phone-offset">
+          <img src="../assets/img/uiux/visitbrief-field-truth.png" alt="VisitBrief Field-Truth Prices and Wait screen exported from Figma" loading="lazy" />
+          <figcaption>03 • Field-Truth Prices &amp; Wait</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Filterable Case Studies -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Selected Product &amp; UX Work</span>
+      <h2 class="section-title gradient-text">Case Studies</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="ux-filter-bar" role="tablist" aria-label="Filter case studies">
+      <button type="button" class="ux-filter active" data-filter="all">All</button>
+      <button type="button" class="ux-filter" data-filter="mobile">Mobile &amp; Web</button>
+      <button type="button" class="ux-filter" data-filter="health">Health-Tech</button>
+      <button type="button" class="ux-filter" data-filter="ai">AI &amp; Dashboards</button>
+    </div>
+
+    <div class="ux-grid" id="ux-cases-grid">
+      <!-- Rendered by uiux.js -->
+    </div>
+  </div>
+</section>
+
+<!-- Design System Showcase -->
+<section class="section section-alt" id="system">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Figma → Code Token Parity</span>
+      <h2 class="section-title gradient-text">VisitBrief Token Spec</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="ux-swatch-grid">
+      <div class="ux-swatch"><div class="ux-swatch-chip" style="background:#0D9488;"></div><strong>Brand Primary</strong><code>#0D9488</code></div>
+      <div class="ux-swatch"><div class="ux-swatch-chip" style="background:#0F172A;"></div><strong>Text Primary</strong><code>#0F172A</code></div>
+      <div class="ux-swatch"><div class="ux-swatch-chip" style="background:#F8FAFC; border:1px solid #cbd5e1;"></div><strong>Canvas</strong><code>#F8FAFC</code></div>
+      <div class="ux-swatch"><div class="ux-swatch-chip" style="background:#059669;"></div><strong>Low Wait / OK</strong><code>#059669</code></div>
+      <div class="ux-swatch"><div class="ux-swatch-chip" style="background:#D97706;"></div><strong>Moderate Wait</strong><code>#D97706</code></div>
+      <div class="ux-swatch"><div class="ux-swatch-chip" style="background:#DC2626;"></div><strong>Allergy / High Wait</strong><code>#DC2626</code></div>
+    </div>
+
+    <div class="ux-type-card">
+      <div>
+        <span class="ux-type-tag">TYPE SCALE • INTER</span>
+        <p class="ux-type-sample-lg">1-Page Doctor Summary</p>
+        <p class="ux-type-sample-sm">Morning dizziness x 4 days • Fasting sugar 142–168 mg/dL • Blood O+</p>
+      </div>
+      <div class="ux-type-meta">
+        <span><code>Heading</code> 20px Bold</span>
+        <span><code>Card Title</code> 14px SemiBold</span>
+        <span><code>Body</code> 13px Regular</span>
+        <span><code>Chip / Label</code> 11px SemiBold</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Case Study Detail Modal -->
+<div class="ux-modal hidden" id="ux-modal" role="dialog" aria-modal="true" aria-labelledby="ux-modal-title">
+  <div class="ux-modal-card">
+    <div class="ux-modal-head">
+      <div>
+        <span class="ux-pill ux-pill-cyan" id="ux-modal-cat">Category</span>
+        <h3 id="ux-modal-title">Title</h3>
+      </div>
+      <button type="button" class="ux-modal-close" id="ux-modal-close" aria-label="Close modal">&times;</button>
+    </div>
+    <div class="ux-modal-body" id="ux-modal-body"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>UI/UX Portfolio by <a href="../">Rajat Koorse</a> · Hosted on GitHub Pages</p>
+    <p style="margin-top:6px; font-size:0.75rem; color:var(--text-muted);">
+      <a href="../" style="color:var(--text-muted);">← Main Site</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.figma.com/design/znrMTdxx1dprXy9bKwnedv" target="_blank" rel="noopener" style="color:var(--text-muted);">Figma</a>
+      &nbsp;·&nbsp;
+      <a href="../notes/" style="color:var(--text-muted);">Notes</a>
+    </p>
+  </div>
+</footer>
+
+<script src="../assets/js/particles.js?v=2"></script>
+<script src="uiux.js?v=1"></script>
+</body>
+</html>
